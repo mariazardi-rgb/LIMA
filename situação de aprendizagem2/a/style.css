@@ -1,0 +1,174 @@
+/* Reset e Configurações Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-azul: #2563EB;      
+    --cor-azul-suave: #EFF6FF;
+    --cor-neutra-bg: #F8FAFC;
+    --cor-neutra-texto: #1E293B; 
+    --cor-neutra-suave: #64748B; 
+    --cor-borda: #E2E8F0;  
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--cor-neutra-bg);
+    color: var(--cor-neutra-texto);
+    line-height: 1.7;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 640px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 48px;
+    border-radius: 12px;
+    border: 1px solid var(--cor-borda);
+}
+
+header {
+    margin-bottom: 36px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+h1 {
+    font-size: 1.85rem;
+    font-weight: 600;
+    color: var(--cor-neutra-texto);
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+}
+
+.subtitulo {
+    color: var(--cor-azul);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cor-azul);
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 1rem;
+    color: var(--cor-neutra-texto);
+}
+
+.lista-interesses {
+    list-style: none;
+}
+
+.lista-interesses li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 10px;
+}
+
+.lista-interesses li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--cor-azul);
+}
+
+.lista-interesses strong {
+    font-weight: 600;
+}
+
+/* Estilização da Imagem */
+.area-imagem {
+    margin-top: 24px;
+    background-color: var(--cor-neutra-bg);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+}
+
+.area-imagem img {
+    width: 100%;
+    max-height: 240px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.area-imagem figcaption {
+    font-size: 0.8rem;
+    color: var(--cor-neutra-suave);
+    margin-top: 8px;
+    text-align: center;
+}
+
+/* Tags de Conhecimentos e Habilidades */
+.tags-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags-habilidades span {
+    background-color: var(--cor-azul-suave);
+    color: var(--cor-azul);
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+/* Card do Projeto Atual */
+.card-projeto {
+    background-color: var(--cor-neutra-bg);
+    border-left: 3px solid var(--cor-azul);
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+}
+
+.card-projeto h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--cor-neutra-texto);
+}
+
+.card-projeto p {
+    font-size: 0.92rem;
+    color: var(--cor-neutra-suave);
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--cor-borda);
+    font-size: 0.85rem;
+    color: var(--cor-neutra-suave);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}
